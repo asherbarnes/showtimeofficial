@@ -23,8 +23,9 @@ export const indexedRoutes = [
 ];
 
 /**
- * Sitemaps need absolute URLs, and the production domain is not decided
- * (CONTENT_NEEDED B7), so the sitemap is empty until SITE_URL is set.
+ * Sitemaps need absolute URLs. The origin comes from SITE_URL, or from the
+ * Vercel production host when that build has no SITE_URL. Local and preview
+ * builds without an origin emit an empty sitemap.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!siteUrl) return [];

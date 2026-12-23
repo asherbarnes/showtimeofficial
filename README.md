@@ -63,8 +63,8 @@ See `.env.example`. Both are optional.
 
 | Variable | Effect |
 | --- | --- |
-| `SITE_URL` | Canonical origin. Enables `metadataBase`, canonical URLs and the sitemap. **The production domain is not decided**, so leave it unset. |
-| `ALLOW_INDEXING` | `true` allows crawling. Anything else outputs `robots.txt` `Disallow: /` plus a `noindex` meta tag. It only takes effect when `SITE_URL` is also set. |
+| `SITE_URL` | Canonical origin, with no trailing path. Enables `metadataBase`, canonical URLs and the sitemap. On a Vercel production build, the project's production host is used when this is unset. Prefer the host that returns 200. |
+| `ALLOW_INDEXING` | Local and preview builds stay `noindex`. Vercel production builds are indexable unless this is `false`. `true` indexes a non-production build. `robots.txt` always allows crawling, including CSS and JS. |
 
 ## Deployment considerations
 

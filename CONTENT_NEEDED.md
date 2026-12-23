@@ -254,7 +254,7 @@ _Carried over from the P0 pass._
 **Current state** (updated 2026-12-22)
 - **Original player records confirmed accurate by the client (2026-10-12).** The first 5 entries stay in the original repo order: Jaden Sweeney, Brandon Boyd, Dylan Galvan, Shaade Williams, Emilie Ngo. On 2026-12-22 the client supplied 15 additional inductees, and Bishop Alemany as Brandon Boyd's high school. All entries are `verificationStatus: "verified"`; each `consent` is still `"pending"`.
 - **In the main navigation** (desktop and mobile, after About), via `primaryNav` in `lib/site.ts`. Not in the footer.
-- **Still `noindex` and out of the sitemap**, behind one switch: `flags.hallOfFameIndexable` in `lib/flags.ts` (currently `false`). Setting it to `true` removes the page's `robots` override and adds `/hall-of-fame` to `app/sitemap.ts` together. Site-wide indexing still also needs `SITE_URL` and `ALLOW_INDEXING=true`.
+- **Still `noindex` and out of the sitemap**, behind one switch: `flags.hallOfFameIndexable` in `lib/flags.ts` (currently `false`). Setting it to `true` removes the page's `robots` override and adds `/hall-of-fame` to `app/sitemap.ts` together. Site-wide indexing is on for Vercel production unless `ALLOW_INDEXING=false`. Canonical URLs and the sitemap still need `SITE_URL`, or the Vercel production host.
 - **noindex does not make a page private.** Now that it's linked from the nav, every visitor can reach it once deployed. Publication approval (below) should be in hand before deploying.
 - Fields a source left as "—" (and stages a new entry did not list) are **omitted**, not shown as "none".
 - No photos, years, statistics, awards or bios. Layout: `components/sections/PlayerRoster.tsx` (DESIGN 10.13).

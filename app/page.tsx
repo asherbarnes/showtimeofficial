@@ -16,7 +16,8 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = {
   ...pageMetadata({
     title: "Youth Training in San Jose",
-    description: business.mission,
+    description:
+      "Showtime Basketball Academy is a youth basketball academy in San Jose. Athletes train at The Grove in Academy, Fundamentalists, and Individual Training.",
     path: "/",
   }),
   title: { absolute: `${business.name} | Youth Training in San Jose` },

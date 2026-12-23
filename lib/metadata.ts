@@ -2,13 +2,34 @@ import type { Metadata } from "next";
 import { business } from "./site";
 
 /**
- * The production domain is not decided (CONTENT_NEEDED B7), so canonical URLs,
- * metadataBase and the sitemap only exist when SITE_URL is set. Indexing also
- * requires ALLOW_INDEXING=true, so staging and local builds stay noindex.
+ * Canonical URLs, metadataBase and the sitemap need an absolute origin.
+ * SITE_URL wins when set. On a Vercel production build, fall back to the
+ * project's production host so the live site can publish a sitemap without
+ * hard-coding a domain. Preview and local builds stay without an origin.
  */
-export const siteUrl: URL | undefined = process.env.SITE_URL ? new URL(process.env.SITE_URL) : undefined;
+function resolveSiteUrl(): URL | undefined {
+  const configured = process.env.SITE_URL?.trim();
+  if (configured) return new URL(configured);
 
-export const allowIndexing = Boolean(siteUrl) && process.env.ALLOW_INDEXING === "true";
+  const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  if (process.env.VERCEL_ENV === "production" && productionHost) {
+    const host = productionHost.replace(/^https?:\/\//, "");
+    return new URL(`https://${host}`);
+  }
+
+  return undefined;
+}
+
+export const siteUrl: URL | undefined = resolveSiteUrl();
+
+/**
+ * Indexing stays off for local and preview builds. Production is indexable
+ * unless ALLOW_INDEXING is explicitly "false". ALLOW_INDEXING=true still
+ * turns indexing on for a non-production build.
+ */
+export const allowIndexing =
+  process.env.ALLOW_INDEXING === "true" ||
+  (process.env.VERCEL_ENV === "production" && process.env.ALLOW_INDEXING !== "false");
 
 type PageMetaInput = {
   title: string;
