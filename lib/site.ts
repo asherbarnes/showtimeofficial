@@ -3,8 +3,9 @@
  *
  * Since 2026-10-19 the original repo (asherbarnes/Showtimebasketball, commit
  * 3bfcb18) is the source of truth for site content, at the agency's direction.
- * The mission, phone, hours and YouTube channel below come from it and are
- * still unconfirmed by the client (CONTENT_NEEDED B8, I2, O3).
+ * The mission, hours and YouTube channel below come from it and are still
+ * unconfirmed by the client (CONTENT_NEEDED B8, I2, O3). The phone number was
+ * supplied for this site on 2026-12-22.
  */
 
 export const business = {
@@ -18,7 +19,7 @@ export const business = {
   /** "Our Mission" (original repo, every page). */
   mission:
     "Showtime Basketball builds athletes through a culture of hard work, discipline, and leadership, using basketball as a platform for intentional coaching and mentorship that develops character, skill, and success beyond the court.",
-  phone: { display: "(408) 888-6739", href: "tel:+14088886739" },
+  phone: { display: "(408) 915-6710", href: "tel:+14089156710" },
   hours: [
     { days: "Monday to Thursday", time: "5:00 PM to 7:30 PM" },
     { days: "Friday", time: "Closed" },

@@ -25,7 +25,7 @@ At the agency's direction, the original repo (`asherbarnes/Showtimebasketball`, 
 
 **Now published but still unconfirmed by the client**
 - Mission paragraph (I2): Home, About, footer
-- Phone (408) 888-6739 and hours Mon–Thu 5:00–7:30 PM, Sat 9:00–11:30 AM, Fri/Sun closed (B8): Contact, FAQs, footer, Privacy Policy
+- Phone (408) 915-6710 (supplied 2026-12-22; replaces the repo number) and hours Mon–Thu 5:00–7:30 PM, Sat 9:00–11:30 AM, Fri/Sun closed (B8): Contact, FAQs, footer, Privacy Policy
 - "South Bay's Premier Training Program" (I14): Home hero
 - Four parent testimonials, the first truncated as in the source (I7): Home
 - "Small groups of up to six" (I4): Home, About, Memberships
@@ -186,7 +186,7 @@ _Carried over from the P0 pass._
 
 ### B8. Verified contact details
 **Questions**
-- Is **(408) 888-6739** Showtime's public phone (it appears in no official source)?
+- Is **(408) 915-6710** (supplied 2026-12-22) Showtime's public phone? The previous repo number, (408) 888-6739, appeared in no official source.
 - What is the public **email**? The official FAQ says "email us" to cancel, but no address is published.
 - Should hours be published? The repo's hours conflict with the Minos schedule (C11).
 
@@ -251,12 +251,12 @@ _Added 2026-10-19._
 
 _Carried over from the P0 pass._
 
-**Current state** (updated 2026-10-12)
-- **Player records confirmed accurate by the client (2026-10-12).** All 5 entries are `verificationStatus: "verified"`; each `consent` is still `"pending"`. Order and values are unchanged from the original repo page: Jaden Sweeney, Brandon Boyd, Dylan Galvan, Shaade Williams, Emilie Ngo.
+**Current state** (updated 2026-12-22)
+- **Original player records confirmed accurate by the client (2026-10-12).** The first 5 entries stay in the original repo order: Jaden Sweeney, Brandon Boyd, Dylan Galvan, Shaade Williams, Emilie Ngo. On 2026-12-22 the client supplied 15 additional inductees, and Bishop Alemany as Brandon Boyd's high school. All entries are `verificationStatus: "verified"`; each `consent` is still `"pending"`.
 - **In the main navigation** (desktop and mobile, after About), via `primaryNav` in `lib/site.ts`. Not in the footer.
 - **Still `noindex` and out of the sitemap**, behind one switch: `flags.hallOfFameIndexable` in `lib/flags.ts` (currently `false`). Setting it to `true` removes the page's `robots` override and adds `/hall-of-fame` to `app/sitemap.ts` together. Site-wide indexing still also needs `SITE_URL` and `ALLOW_INDEXING=true`.
 - **noindex does not make a page private.** Now that it's linked from the nav, every visitor can reach it once deployed. Publication approval (below) should be in hand before deploying.
-- Fields the original left as "—" (Brandon Boyd's high school; everyone else's pro team) are **omitted**, not shown as "none".
+- Fields a source left as "—" (and stages a new entry did not list) are **omitted**, not shown as "none".
 - No photos, years, statistics, awards or bios. Layout: `components/sections/PlayerRoster.tsx` (DESIGN 10.13).
 
 **Needed for publication approval** (blocks `hallOfFameIndexable` and deployment)
@@ -267,10 +267,10 @@ _Carried over from the P0 pass._
 - [ ] A way for players or families to request a correction or removal (needs a verified contact route; see B8).
 
 **Optional follow-ups** (not blocking)
-- [ ] Brandon Boyd's high school (blank in the original; omitted on the page).
+- [x] Brandon Boyd's high school (supplied by the client 2026-12-22: Bishop Alemany).
 - [ ] Should "UMary" be shown in full (e.g. University of Mary)? Display only; the client confirmed the entry as accurate.
 - [ ] Any later level missing for players without a pro entry.
-- [ ] Any additional **verified** inductees. Never add names, statistics or awards without confirmation.
+- [x] Additional **verified** inductees supplied by the client on 2026-12-22. Never add names, statistics or awards without confirmation.
 - [ ] Optional photos or links, with rights and consent.
 
 **Done**

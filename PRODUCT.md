@@ -307,7 +307,7 @@ URLs shown were all checked on 2026-10-10. Lowercase journey letters match the a
 | Name | Showtime Basketball Academy (Showtime Basketball LLC) | VERIFIED |
 | Est. | 2017 | VERIFIED |
 | Address | The Grove, 2099 S 10th St, Unit 90, San Jose, CA 95112 | VERIFIED (S10, S11) |
-| Phone | (408) 888-6739 | **UNVERIFIED**: appears in the repo only; not on S1 or M1 |
+| Phone | (408) 915-6710 | Supplied for this site on 2026-12-22. The original repo listed (408) 888-6739, which was unverified and not on S1 or M1. |
 | Email | None published (the FAQ says "email us") | Gap |
 | Hours | Repo shows Mon–Thu 5–7:30 PM, Sat 9–11:30 AM, Fri closed | **CONFLICTING** with the Minos schedule (Fridays; 3–8 PM) |
 | Leadership | Coach Derrick Nguyen (Founder & Director); Coach Anthony "Ant" Gardner (Co-Director; also "Co-Director & Head Trainer"); Coach Kimo (Athletic Director) | VERIFIED (S2) |
@@ -557,11 +557,11 @@ Yelp (`yelp.com/biz/showtime-basketball-academy-san-jose`, "13 Reviews" per sear
 | C17 | Drop-in eligibility wording | S7 "Yes, we accept drop-ins" (no restriction stated) vs S5 "DROP-IN (members only)" | Both current | Not contradictory, but S7 is less specific. The new site links the FAQ answer to the "Members only" drop-in section. Confirm drop-ins are members-only. |
 | C12 | Select / AAU | "Head of Select Development" (S2); IG "SELECT"; Bay Hoops AAU listing (X1) vs "not an AAU-first program" (S1) | Third-party is weakest | Confirm before any mention |
 | U1 | Mission paragraph | Repo only | | Confirm or replace |
-| U2 | Phone (408) 888-6739 | Repo only | | Confirm |
+| U2 | Phone | Repo listed (408) 888-6739. Site now uses (408) 915-6710, supplied 2026-12-22 | | Confirm if needed |
 | U3 | Testimonials (4) | Repo only; possibly Yelp | | Confirm source and permission |
 | U4 | "Premier" superlatives; FIBA "Olympic" claims | S1 and G1 marketing | | Client approval to keep |
 | U5 | Derrick NBA "trained alongside" claim | S2 | | Substantiate or omit |
-| U6 | Hall of Fame entries (5) | Repo only; **accuracy confirmed by the client 2026-10-12** | | Consent still needed before indexing (see `CONTENT_NEEDED.md` I11) |
+| U6 | Hall of Fame entries (5 from the repo, plus 15 supplied by the client 2026-12-22) | Repo entries: **accuracy confirmed by the client 2026-10-12**. Later entries are client-supplied. | | Consent still needed before indexing (see `CONTENT_NEEDED.md` I11) |
 
 ## 15. Client Decisions Needed
 
